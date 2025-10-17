@@ -1,0 +1,22 @@
+# Temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*~
+
+# Editor swap files
+*.swp
+*.swo
+
+# IDE directories
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
